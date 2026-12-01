@@ -58,7 +58,7 @@
     "express": "^4.18.2",
     "inquirer": "^8.2.5",
     "nestia": "catalog:samchon",
-    "prisma-markdown": "^4.0.0",
+    "prisma-markdown": "^4.0.1",
     "rimraf": "catalog:utils",
     "swagger-ui-express": "^5.0.0",
     "ttsc": "catalog:typescript",
