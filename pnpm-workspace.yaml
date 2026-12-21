@@ -22,4 +22,4 @@ catalogs:
     "@ttsc/lint": *ttsc
     "@ttsc/paths": *ttsc
     "@ttsc/unplugin": *ttsc
-    typescript: ^7.0.2
+    typescript: ^7.1.2
